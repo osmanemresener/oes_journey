@@ -1,0 +1,3 @@
+requests>=2.31
+# yalnızca testler için
+pytest>=8

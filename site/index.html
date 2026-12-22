@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Al ya da Bekle — fiyat takibi (prototip)</title>
+  <meta name="description" content="Market, teknoloji ve tekstil ürünlerinde günlük fiyat takibi ve al/bekle sinyali. Prototip.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-row">
+      <div class="brand">
+        <span class="brand-name">Al ya da Bekle</span>
+        <span class="pill">Prototip</span>
+      </div>
+      <div class="mode" role="group" aria-label="Veri kaynağı">
+        <button type="button" data-mode="data" aria-pressed="true">Gerçek veri</button>
+        <button type="button" data-mode="demo" aria-pressed="false">Demo geçmiş</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div id="banner" class="banner" role="status" hidden></div>
+
+    <section class="hero">
+      <h1>Bugün alınır mı, beklenir mi?</h1>
+      <p class="lead">Fiyatları her gün kaydediyoruz. Bugünkü fiyat gerçekten iyi mi, yoksa
+        beklemek mi daha mantıklı, ürün ürün söylüyoruz.</p>
+      <div id="stats" class="stats"></div>
+    </section>
+
+    <nav id="tabs" class="tabs" aria-label="Ürün grubu"></nav>
+
+    <section class="filters" aria-label="Filtreler">
+      <input id="q" type="search" placeholder="Ürün ya da marka ara" aria-label="Ürün ya da marka ara">
+      <div id="signals" class="chips" role="group" aria-label="Sinyal"></div>
+      <label class="field">Kaynak
+        <select id="source"></select>
+      </label>
+      <label class="field">Kategori
+        <select id="category"></select>
+      </label>
+      <label class="field">Sıralama
+        <select id="sort">
+          <option value="default">Önerilen</option>
+          <option value="discount">İndirim oranı</option>
+          <option value="price-asc">Fiyat (artan)</option>
+          <option value="price-desc">Fiyat (azalan)</option>
+          <option value="unit">Birim fiyat (artan)</option>
+        </select>
+      </label>
+      <label class="check"><input id="watchOnly" type="checkbox"> Yalnızca takip listem</label>
+    </section>
+
+    <p id="count" class="count" aria-live="polite"></p>
+    <main id="grid" class="grid"></main>
+    <div class="more-row"><button id="more" type="button" class="btn" hidden>Daha fazla göster</button></div>
+
+    <section class="how" aria-labelledby="how-title">
+      <h2 id="how-title">Sinyal nasıl hesaplanıyor?</h2>
+      <div class="how-grid">
+        <div>
+          <span class="sig sig-al"><span class="sig-icon" aria-hidden="true">✓</span>Al</span>
+          <p>Fiyat, pencerenin en düşüğüne yakın ve olağan fiyatın en az %5 altında.</p>
+        </div>
+        <div>
+          <span class="sig sig-bekle"><span class="sig-icon" aria-hidden="true">‖</span>Bekle</span>
+          <p>Fiyat olağan seviyenin üstünde, ya da ürün düzenli indirime giriyor ve şu an indirimde değil.</p>
+        </div>
+        <div>
+          <span class="sig sig-normal"><span class="sig-icon" aria-hidden="true">–</span>Normal</span>
+          <p>Ne fırsat ne pahalı. Fiyat zamlandıysa da burada görünür: zamdan sonra beklemek işe yaramaz.</p>
+        </div>
+      </div>
+      <p class="fine">Pencere markette 30, teknoloji ve tekstilde 60 gündür; "olağan fiyat" o pencerenin
+        ortancasıdır. Yüksek enflasyonda eski fiyatlar geri gelmediği için "tüm zamanların en düşüğü"ne
+        bakmıyoruz. Sinyal için en az 7 günlük kayıt gerekir.</p>
+    </section>
+  </div>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>Fiyatlar mağazaların herkese açık sayfalarından günde bir kez okunur; bölgeye, saate ve
+        kart kampanyalarına göre değişebilir. Satın almadan önce mağazada kontrol edin.
+        Bu site mağazalarla bağlantılı değildir ve satış yapmaz.</p>
+      <p id="footMeta" class="fine"></p>
+    </div>
+  </footer>
+
+  <dialog id="detail" aria-labelledby="detailTitle"></dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+# `python -m albekle build` ile üretilir
+site/data.json
+site/demo.json

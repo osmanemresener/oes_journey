@@ -1,0 +1,129 @@
+{
+ "successful": true,
+ "data": {
+  "pageCount": 48,
+  "hitCount": 1433,
+  "storeProductInfos": [
+   {
+    "sku": "12500386",
+    "name": "Sütaş Süzme Yoğurt 750 G",
+    "brand": {
+     "name": "Sütaş",
+     "id": 730,
+     "prettyName": "sutas-b-2da"
+    },
+    "prettyName": "sutas-suzme-yogurt-750-g-p-bebda2",
+    "status": "IN_SALE",
+    "regularPrice": 15995,
+    "shownPrice": 13995,
+    "badges": [
+     {
+      "name": "PRICE_PROMOTED",
+      "value": "159,95 TL",
+      "colorCodes": [
+       "#808284",
+       "#ffe200"
+      ]
+     },
+     {
+      "name": "MIGROSKOP",
+      "value": "MİGROSKOP",
+      "colorCodes": [
+       "#FFF8E5",
+       "#4B4C4E"
+      ]
+     }
+    ],
+    "crmDiscountTags": [
+     {
+      "type": "CRM_DISCOUNT",
+      "tag": "%25 Money Hediye!"
+     }
+    ],
+    "images": [
+     {
+      "urls": {
+       "PRODUCT_LIST": "https://images.migrosone.com/sanalmarket/product/12500386/12500386-8c433e-105x105.jpg",
+       "PRODUCT_DETAIL": "https://images.migrosone.com/sanalmarket/product/12500386/12500386-8c433e.jpg",
+       "PRODUCT_HD": "https://images.migrosone.com/sanalmarket/product/12500386/12500386-8c433e-1650x1650.jpg",
+       "CART": "https://images.migrosone.com/sanalmarket/product/12500386/12500386-8c433e-46x46.jpg"
+      },
+      "productId": 20000012500386
+     }
+    ],
+    "unit": "PIECE",
+    "unitAmount": 1
+   },
+   {
+    "sku": "20000077",
+    "name": "M Life Kafessiz M Boy Tavuk Yumurtası 10'lu 53-62 G",
+    "brand": {
+     "name": "M Life",
+     "id": 427,
+     "prettyName": "m-life-b-1ab"
+    },
+    "prettyName": "m-life-kafessiz-m-boy-tavuk-yumurtasi-10lu-53-62-g-p-1312d4d",
+    "status": "IN_SALE",
+    "regularPrice": 10995,
+    "shownPrice": 10995,
+    "badges": [],
+    "crmDiscountTags": [
+     {
+      "type": "CRM_DISCOUNT",
+      "tag": "%25 Money Hediye!"
+     }
+    ],
+    "images": [
+     {
+      "urls": {
+       "PRODUCT_LIST": "https://images.migrosone.com/sanalmarket/product/20000077/20000077_1-4453f4-105x105.jpg",
+       "PRODUCT_DETAIL": "https://images.migrosone.com/sanalmarket/product/20000077/20000077_1-4453f4.jpg",
+       "PRODUCT_HD": "https://images.migrosone.com/sanalmarket/product/20000077/20000077_1-4453f4-1650x1650.jpg",
+       "CART": "https://images.migrosone.com/sanalmarket/product/20000077/20000077_1-4453f4-46x46.jpg"
+      },
+      "productId": 20000020000077
+     }
+    ],
+    "unit": "PIECE",
+    "unitAmount": 1
+   },
+   {
+    "sku": "10101987",
+    "name": "Bahçıvan Mozzarella Peyniri Rende 200 G",
+    "brand": {
+     "name": "Bahçıvan",
+     "id": 729,
+     "prettyName": "bahcivan-b-2d9"
+    },
+    "prettyName": "bahcivan-mozzarella-peyniri-rende-200-g-p-9a24e3",
+    "status": "IN_SALE",
+    "regularPrice": 27295,
+    "shownPrice": 27295,
+    "badges": [
+     {
+      "name": "CROSS_PROMOTED",
+      "value": "2 Al 1 Öde",
+      "colorCodes": [
+       "#808284",
+       "#ffffff"
+      ]
+     }
+    ],
+    "crmDiscountTags": [],
+    "images": [
+     {
+      "urls": {
+       "PRODUCT_LIST": "https://images.migrosone.com/sanalmarket/product/10101987/10101987-f7e0cb-105x105.jpg",
+       "PRODUCT_DETAIL": "https://images.migrosone.com/sanalmarket/product/10101987/10101987-f7e0cb.jpg",
+       "PRODUCT_HD": "https://images.migrosone.com/sanalmarket/product/10101987/10101987-f7e0cb-1650x1650.jpg",
+       "CART": "https://images.migrosone.com/sanalmarket/product/10101987/10101987-f7e0cb-46x46.jpg"
+      },
+      "productId": 20000010101987
+     }
+    ],
+    "unit": "PIECE",
+    "unitAmount": 1
+   }
+  ]
+ }
+}
